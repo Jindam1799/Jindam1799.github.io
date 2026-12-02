@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.jindamlab.deongi",
+    "sha256_cert_fingerprints": [
+      "3E:92:E1:E0:DB:B3:18:BE:05:B7:6C:FE:F1:9C:C6:99:89:F2:E4:B9:ED:D5:E8:EF:B9:F7:0A:31:A0:C8:28:6C"
+    ]
+  }
+}]
